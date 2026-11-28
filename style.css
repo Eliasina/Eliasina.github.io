@@ -90,7 +90,6 @@ header::after{
     padding: 0;
 }
 #powitanie{
-    background-color: white;
     padding: 15px;
     margin-top: 40px;
     border-radius: 15px;
@@ -98,7 +97,7 @@ header::after{
 #powitanie h2,
 #powitanie p {
     display: inline;
-    font-size: 24px;
+    font-size: 26px;
     font-weight: normal;
 }
 #programy{
@@ -191,18 +190,18 @@ header::after{
 }
 #zaproszenie{
     text-align: center;
-    color: white;
+    color: #333333;
     margin-top: 30px;
     margin-bottom: 80px;
 }
 #zaproszenie h2{
-    font-size: 36px;
+    font-size: 26px;
     font-weight: bold;
     margin: 0;
 }
 
 #zaproszenie p{
-    font-size: 30px;
+    font-size: 20px;
     font-weight: bold;
     margin: 10px;
 }
