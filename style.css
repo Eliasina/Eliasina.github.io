@@ -71,7 +71,7 @@ header::after{
     padding: 10px;
 }
 #portfolio{
-    background-image: url("../zdjęcia/chmury.png");
+    background-image: url("chmury.png");
 }
 #portfolio .zawartosc{
     display: flex;
@@ -101,7 +101,7 @@ header::after{
     font-weight: normal;
 }
 #programy{
-    background-image: url("../zdjęcia/morze.png");
+    background-image: url("morze.png");
 }
 #programy .zawartosc{
     display: flex;
@@ -193,7 +193,7 @@ header::after{
     accent-color: black;
 }
 #kontakt{
-    background-image: url("../zdjęcia/morze.png");
+    background-image: url("morze.png");
 }
 
 #kontakt .zawartosc{
