@@ -14,10 +14,11 @@
             border-radius: 10px;
             font-family: sans-serif;
             image-rendering: pixelated;
-            background-image: url('chmury.png');
-            background-size: cover;       
-            background-position: center;  
-            background-repeat: no-repeat; 
+            background-image: url('../zdjęcia/chmury.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            box-sizing: border-box;
         }
 
         .opcja {
@@ -56,6 +57,20 @@
             font-size: 14px;
             margin-bottom: 16px;
         }
+
+        @media (max-width: 480px) {
+            .foormularz {
+                width: 92%;
+                margin: 30px auto;
+                padding: 20px;
+            }
+
+
+            .opcja label,
+            .zgoda {
+                font-size: 13px;
+            }
+        }
     </style>
 </head>
 
@@ -74,7 +89,8 @@
             </div>
             <div class="opcja">
                 <label for="tel">Nr. telefonu:</label>
-                <input type="tel" id="tel" name="tel" placeholder="Wpisz nr. tel."  minlength="9" maxlength="12" required>
+                <input type="tel" id="tel" name="tel" placeholder="Wpisz nr. tel." minlength="9" maxlength="12"
+                    required>
             </div>
             <div class="opcja">
                 <label for="gmail">Gmail:</label>
