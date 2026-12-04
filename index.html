@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strona Eliasa</title>
+    <link rel="stylesheet" href="style.css">
+    <!--tak jv zrobił mi chat ale za bardzo mnie kusiło żeby zrobić coś fajnego z awatarem-->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main>
+        <section id="portfolio">
+
+            <header>
+                <h1>Moje Portfolio.exe</h1>
+            </header>
+
+            <div class="zawartosc">
+
+                <div class="okno" id="awatar">
+
+                    <div class="pasek">
+                        <h2>Digitalny Ja</h2>
+                        <span>o o</span>
+                    </div>
+
+                    <div class="wnetrze">
+
+                        <div id="twarz">
+
+                            <img src="../zdjęcia/Awatar-baza.png" alt="Mój awatar">
+
+                            <div class="oko" id="lewe">
+                                <img src="../zdjęcia/oko-lewe.png" class="teczowka" alt="">
+                            </div>
+
+                            <div class="oko" id="prawe">
+                                <img src="../zdjęcia/oko-prawe.png" class="teczowka" alt="">
+                            </div>
+
+                            <img src="../zdjęcia/awatar-mrugnięcie.png" id="mruganie" alt="">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div id="powitanie">
+                    <h2>Siema!</h2> <br>
+                    <p>Witam w mojej pracy.</p> <br>
+                    <p>Prace dedykuje Chatowi GPT</p> <br>
+                    <p>za te piękne oczka</p>
+                </div>
+
+            </div>
+
+        </section>
+        <section id="programy">
+
+            <header>
+                <h2>Zainstalowane programy</h2>
+            </header>
+
+            <div class="zawartosc">
+                <div class="okno" id="software">
+
+                    <div class="pasek">
+                        <h3>Lista zajawek</h3>
+                        <span>o o</span>
+                    </div>
+
+                    <div class="wnetrze">
+                        <ul>
+                            <li>Sprzątanie <progress value="90" max="100"></progress></li>
+                            <li>Auta marki BMW <progress value="100" max="100"></progress></li>
+                            <li>Sprzątanie auta <progress value="200" max="100"></progress></li>
+                            <li>Słuchanie muzyki <progress value="77" max="100"></progress></li>
+                            <li>Granie <progress value="20" max="100"></progress></li>
+                            <li>Pisanie kodu <progress value="99" max="100"></progress></li>
+                        </ul>
+                    </div>
+
+                </div>
+                <div class="okno" id="jezyki">
+
+                    <div class="pasek">
+                        <h3>Języki</h3>
+                        <span>o o</span>
+                    </div>
+
+                    <div class="wnetrze">
+                        <ul>
+                            <li>Angielski <progress value="60" max="100"></progress></li>
+                            <li>Niemiecki <progress value="40" max="100"></progress></li>
+                            <li>Polski <progress value="20" max="100"></progress></li>
+                        </ul>
+                    </div>
+
+                </div>
+                <div class="okno" id="omnie">
+
+                    <div class="pasek">
+                        <h3>O mnie</h3>
+                        <span>o o</span>
+                    </div>
+
+                    <div class="wnetrze">
+                        <p>Witam serdecznie, z tej strony rasowy informatyk, zajmuje się głównie pracą, nauką i siłownią
+                            o ile mam na nią siłe. Życie jest zbyt krótkie żeby nic nie robić więc ja staram się ciągle
+                            robić niepotrzebne rzeczy</p>
+                    </div>
+
+                </div>
+
+                <div class="okno" id="spotify">
+
+                    <div class="pasek">
+                        <h3>Spotify</h3>
+                        <span>o o</span>
+                    </div>
+
+                    <div class="wnetrze">
+
+                        <div id="piosenka">
+                            <p id="tytul">All Inclusive</p>
+                            <p id="wykonawca">Pokahontaz, Magiera, Kleszcz</p>
+                        </div>
+                    </div>
+
+                    <div id="sterowanie">
+                        <button onclick="poprzednia()">⏮</button>
+                        <button>⏸</button>
+                        <button onclick="nastepna()">⏭</button>
+                    </div>
+                    <div id="czas">
+                        <span id="aktualny-czas">1:42</span>
+                        <progress id="postep" value="102" max="124"></progress>
+                        <span id="dlugosc">2:04</span>
+                    </div>
+
+                    <div id="lyrics">
+                        <p id="tekst">
+                            ~Dziś odróźniam szczęscie od chwilowej przyjemności<br>
+                            Jako dwie skrojności na jednej osi wartości~
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            </div>
+
+        </section>
+        <section id="kontakt">
+
+            <header>
+                <h2>Connect.exe</h2>
+            </header>
+
+            <div class="zawartosc">
+
+                <div id="zaproszenie">
+                    <h2>Chcesz ze mną pracować?</h2>
+                    <p>Ja z tobą nie(:</p>
+                </div>
+
+                <div class="okno" id="dane-kontaktowe">
+
+                    <div class="pasek">
+                        <h3>Kontakt</h3>
+                        <span>o o</span>
+                    </div>
+
+                    <div class="wnetrze">
+
+                        <ul>
+
+                            <li>
+                                Email:
+                                <a href="https://mail.google.com">Taki tam gmail</a>
+                            </li>
+
+                            <li>
+                                Facebook:
+                                <a href="https://www.facebook.com">Strona Facebook</a>
+                            </li>
+
+                            <li>
+                                Instagram:
+                                <a href="https://www.instagram.com">A to jest Instagram</a>
+                            </li>
+
+                            <li>
+                                Telefon:
+                                <a href="https://www.apple.com/pl/iphone-18-pro/?afid=p240%7Cgo~cmp-24239436898~adg-199721634443~ad-824040021342_kwd-852826203119~dev-c~ext-~prd-~mca-~nt-search&cid=wwa-pl-kwgo-iphone-noncore_iphonefamily-iphone18promax-iphonefamily_hero_avail_190926-iPhone_Core_Broad-iPhone18ProMax_Broad-">
+                                    A tu telefon</a>
+                            </li>
+                            <li>
+                                Formularz:
+                                <a href="Formularz.html">Formularz do kontaktu</a>
+
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

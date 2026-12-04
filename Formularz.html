@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .foormularz {
+            width: 380px;
+            margin: 80px auto;
+            padding: 30px;
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            font-family: sans-serif;
+            image-rendering: pixelated;
+            background-image: url('../zdjęcia/chmury.png');
+            background-size: cover;       
+            background-position: center;  
+            background-repeat: no-repeat; 
+        }
+
+        .opcja {
+            margin-bottom: 16px;
+        }
+
+        .opcja label {
+            display: block;
+            margin-bottom: 6px;
+            font-size: 14px;
+            color: #444;
+        }
+
+        .opcja input,
+        .opcja textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+            font-family: inherit;
+            box-sizing: border-box;
+        }
+
+        .opcja input {
+            height: 40px;
+        }
+
+        .opcja textarea {
+            height: 100px;
+            resize: vertical;
+        }
+
+        .zgoda {
+            color: #444;
+            font-size: 14px;
+            margin-bottom: 16px;
+        }
+    </style>
+</head>
+
+<body>
+    <form
+        action="https://script.google.com/macros/s/AKfycbxjS710lpAPyhOK2cM2OcVyINFiuZcFU-2E_j3BIvKPUC9kAJvA4s4anQynOMRRE5Vp/exec"
+        method="POST">
+        <section class="foormularz">
+            <div class="opcja">
+                <label for="imie">Imie:</label>
+                <input type="text" id="imie" name="imie" placeholder="Wpisz imie" required>
+            </div>
+            <div class="opcja">
+                <label for="nazwisko">Nazwisko:</label>
+                <input type="text" id="nazwisko" name="nazwisko" placeholder="Wpisz nazwisko" required>
+            </div>
+            <div class="opcja">
+                <label for="tel">Nr. telefonu:</label>
+                <input type="tel" id="tel" name="tel" placeholder="Wpisz nr. tel."  minlength="9" maxlength="12" required>
+            </div>
+            <div class="opcja">
+                <label for="gmail">Gmail:</label>
+                <input type="email" id="gmail" name="gmail" placeholder="Wpisz adres gmail" required>
+            </div>
+            <div class="opcja">
+                <label for="wiad">Z jaką sprawą się kontaktujesz?</label>
+                <textarea name="wiad" id="wiad" placeholder="Wpisz o co chodzi"></textarea>
+            </div>
+            <div class="zgoda">
+                <input type="checkbox" id="wiz" name="wiz" checked required>
+                <label for="wiz">Zgoda na przetwarzanie danych</label>
+            </div>
+            <div class="opcja">
+                <button>Wyślij</button>
+            </div>
+        </section>
+
+    </form>
+</body>
+
+</html>
